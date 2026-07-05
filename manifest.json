@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "مار بازی - Snake Game",
+  "short_name": "مار بازی",
+  "description": "بازی کلاسیک مار با مراحل سخت‌تر و رنگ‌های متغیر",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#F4EFDE",
+  "theme_color": "#F4EFDE",
+  "lang": "fa",
+  "dir": "rtl",
+  "categories": ["games", "entertainment"],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

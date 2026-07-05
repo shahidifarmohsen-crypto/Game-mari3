@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>مار بازی | Snake</title>
+<meta name="description" content="بازی کلاسیک مار — هر چه امتیازت بیشتر بشه، مرحله سخت‌تر و مار رنگ عوض می‌کنه">
+<meta name="theme-color" content="#F4EFDE">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <header class="topbar">
+    <h1 class="title">مار<span class="dot">•</span>بازی</h1>
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">امتیاز</span>
+        <span class="stat-value" id="score">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">مرحله</span>
+        <span class="stat-value" id="level">1</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">رکورد</span>
+        <span class="stat-value" id="best">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="board-wrap">
+    <canvas id="board" width="360" height="360"></canvas>
+
+    <div class="overlay" id="overlay">
+      <div class="overlay-card">
+        <p class="overlay-icon">🐍</p>
+        <h2 class="overlay-title" id="overlayTitle">آماده‌ای؟</h2>
+        <p class="overlay-text" id="overlayText">با دکمه‌های پایین یا کشیدن انگشت روی صفحه، مار رو هدایت کن</p>
+        <button class="btn btn-primary" id="btnStart">شروع بازی</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="controls">
+    <button class="btn btn-ghost" id="btnPause">⏸ توقف</button>
+    <button class="btn btn-ghost" id="btnRestart">↻ دوباره</button>
+  </div>
+
+  <div class="dpad" id="dpad">
+    <button class="dbtn dbtn-up" data-dir="up" aria-label="بالا">▲</button>
+    <button class="dbtn dbtn-left" data-dir="left" aria-label="چپ">◀</button>
+    <button class="dbtn dbtn-right" data-dir="right" aria-label="راست">▶</button>
+    <button class="dbtn dbtn-down" data-dir="down" aria-label="پایین">▼</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
